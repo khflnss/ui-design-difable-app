@@ -51,7 +51,7 @@ Halaman yang sudah dirancang:
 - Kamus SIBI
 - Gesture to Text
 
-Alat yang dipakai: **Figma**
+Tools: **Figma**
 
 <!-- Tambahkan gambar setelah di-export ke folder design/mockup/ -->
 <!-- ![Prototipe Difable App](design/mockup/prototipe.png) -->
