@@ -58,12 +58,10 @@ Alat yang dipakai: **Figma**
 
 ## 👥 Tim
 
-| Nama |
-|---|---|
-| **Auliya Nissa** ([@username](https://github.com/username))
-| **Adham** ([@username](https://github.com/username))
-| **Nava** ([@username](https://github.com/username))
-| **Akhdan** ([@username](https://github.com/username))
+- **Auliya Nissa** ([@username](https://github.com/username))
+- **Adham** ([@username](https://github.com/username))
+- **Nava** ([@username](https://github.com/username))
+- **Akhdan** ([@username](https://github.com/username))
 
 ## 📂 Struktur Repository
 
