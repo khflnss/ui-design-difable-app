@@ -6,8 +6,6 @@
 ![Skema](https://img.shields.io/badge/skema-PKM--KC-blue)
 ![Design](https://img.shields.io/badge/design-Figma-F24E1E)
 
-> 📌 **Catatan cakupan:** repository ini berisi hasil perancangan **UI/UX (prototipe Figma)**. Implementasi kode aplikasi belum dikerjakan pada tahap ini.
-
 ---
 
 ## 📖 Tentang Project
@@ -53,29 +51,10 @@ Halaman yang sudah dirancang:
 - Kamus SIBI
 - Gesture to Text
 
-Alat yang dipakai: **Figma** dan **Canva**.
+Alat yang dipakai: **Figma**
 
 <!-- Tambahkan gambar setelah di-export ke folder design/mockup/ -->
 <!-- ![Prototipe Difable App](design/mockup/prototipe.png) -->
-
-## 📊 Status Project
-
-| Tahap | Status |
-|---|---|
-| Studi literatur & analisis kebutuhan | ✅ Selesai |
-| Perancangan UI/UX (Figma) | ✅ Selesai |
-| Storyboard skenario penggunaan | ✅ Selesai |
-| Implementasi aplikasi (coding) | ⏳ Belum dimulai |
-| Integrasi model gesture recognition | ⏳ Belum dimulai |
-| Pengujian dengan pengguna | ⏳ Belum dimulai |
-
-## 🔭 Rencana Pengembangan Selanjutnya
-
-Teknologi berikut **baru rencana** dan belum diimplementasikan:
-
-- **Flutter** untuk aplikasi mobile
-- **YOLOv8** (dilatih untuk SIBI) dan **TensorFlow Lite** untuk pengenalan gestur
-- **Kamus lokal + mesin penerjemah neural** untuk konversi teks Indonesia → Inggris
 
 ## 👥 Tim
 
@@ -86,9 +65,6 @@ Teknologi berikut **baru rencana** dan belum diimplementasikan:
 | **Nava** ([@username](https://github.com/username)) | Front End |
 | **Akhdan** ([@username](https://github.com/username)) | Back End |
 
-**Dosen Pendamping:** Andi Arniaty Arsyad, Ph.D
-**Institusi:** Universitas Al Azhar Indonesia
-
 ## 📂 Struktur Repository
 
 ```
@@ -98,10 +74,5 @@ difable-app/
 │   ├── mockup/          # export tampilan aplikasi (PNG/PDF)
 │   ├── storyboard/      # storyboard skenario penggunaan
 │   └── style-guide.md   # warna, font, komponen
-└── docs/
-    └── ringkasan-proposal.md   # latar belakang, tujuan, metode, jadwal
+
 ```
-
-## 📚 Dokumentasi Lengkap
-
-Latar belakang, rumusan masalah, tujuan, tinjauan pustaka, metode, dan jadwal ada di [`docs/ringkasan-proposal.md`](./docs/ringkasan-proposal.md).
