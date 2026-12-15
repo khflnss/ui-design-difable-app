@@ -58,12 +58,12 @@ Alat yang dipakai: **Figma**
 
 ## 👥 Tim
 
-| Nama | Peran |
+| Nama |
 |---|---|
-| **Adham** ([@username](https://github.com/username)) | Ketua · Fitur Aplikasi |
-| **Auliya Nissa** ([@username](https://github.com/username)) | UI/UX & Prototipe |
-| **Nava** ([@username](https://github.com/username)) | Front End |
-| **Akhdan** ([@username](https://github.com/username)) | Back End |
+| **Auliya Nissa** ([@username](https://github.com/username))
+| **Adham** ([@username](https://github.com/username))
+| **Nava** ([@username](https://github.com/username))
+| **Akhdan** ([@username](https://github.com/username))
 
 ## 📂 Struktur Repository
 
